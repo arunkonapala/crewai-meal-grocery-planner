@@ -1,0 +1,6 @@
+langchain==0.3.20
+crewai==0.141.0
+langchain-community==0.3.19
+duckduckgo-search==7.5.2
+crewai-tools==0.51.1
+python-dotenv==1.1.0

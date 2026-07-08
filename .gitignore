@@ -1,0 +1,24 @@
+# Secrets — never commit API keys
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Agent output artifacts
+meals.json
+shopping_list.json
+shopping_guide.md
+nutrition_analysis.md
+
+# Downloaded lab assets (fetched by the notebook at runtime)
+leftover.py
+config/
+
+# macOS
+.DS_Store
